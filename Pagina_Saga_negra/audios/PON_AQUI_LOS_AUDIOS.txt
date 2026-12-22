@@ -1,0 +1,2 @@
+Nombres exactos: 01.mp3, 02.mp3 ... 12.mp3
+Para cambiar un audio, sube el nuevo con el mismo nombre.
